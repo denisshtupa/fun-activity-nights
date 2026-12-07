@@ -747,6 +747,96 @@
         "Gesti": "x"
       },
       "handBonuses": { "RF": null, "SF": null, "PO": null }
-    }    
+    },
+    {
+      "id": 36,
+      "dayId": 9,
+      "playerCount": 7,
+      "pointsByPlayer": {
+        "Landi": "x",
+        "Duli": 1,
+        "Antonio": 0,
+        "Ervir": "x",
+        "Ardit": 0,
+        "Visi": 0,
+        "Arber": 0,
+        "Klanti": 4,
+        "Denis": "x",
+        "Gesti": 2
+      },
+      "handBonuses": { "RF": null, "SF": null, "PO": "Arber" }
+    },
+    {
+      "id": 37,
+      "dayId": 9,
+      "playerCount": 8,
+      "pointsByPlayer": {
+        "Landi": "x",
+        "Duli": 1,
+        "Antonio": 0,
+        "Ervir": "x",
+        "Ardit": 0,
+        "Visi": "x",
+        "Arber": 0,
+        "Klanti": 2,
+        "Denis": "x",
+        "Gesti": 4
+      },
+      "handBonuses": { "RF": null, "SF": null, "PO": null }
+    },
+    {
+      "id": 38,
+      "dayId": 9,
+      "playerCount": 8,
+      "pointsByPlayer": {
+        "Landi": "x",
+        "Duli": 1,
+        "Antonio": 0,
+        "Ervir": "x",
+        "Ardit": 2,
+        "Visi": "x",
+        "Arber": 0,
+        "Klanti": 4,
+        "Denis": "x",
+        "Gesti": 0
+      },
+      "handBonuses": { "RF": null, "SF": null, "PO": null }
+    },
+    {
+      "id": 39,
+      "dayId": 9,
+      "playerCount": 8,
+      "pointsByPlayer": {
+        "Landi": "x",
+        "Duli": 0,
+        "Antonio": 0,
+        "Ervir": "x",
+        "Ardit": 2,
+        "Visi": "x",
+        "Arber": 1,
+        "Klanti": 4,
+        "Denis": "x",
+        "Gesti": 0
+      },
+      "handBonuses": { "RF": null, "SF": null, "PO": null }
+    },
+    {
+      "id": 40,
+      "dayId": 9,
+      "playerCount": 8,
+      "pointsByPlayer": {
+        "Landi": "x",
+        "Duli": 4,
+        "Antonio": 2,
+        "Ervir": "x",
+        "Ardit": 1,
+        "Visi": "x",
+        "Arber": 0,
+        "Klanti": 0,
+        "Denis": "x",
+        "Gesti": 0
+      },
+      "handBonuses": { "RF": null, "SF": null, "PO": null }
+    }
   ]
 }
