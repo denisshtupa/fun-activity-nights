@@ -587,8 +587,8 @@
       "handBonuses": { "RF": null, "SF": null, "PO": null }
     },
     {
-      "id": 36,
-      "dayId": 8,
+      "id": 32,
+      "dayId": 7,
       "playerCount": 7,
       "pointsByPlayer": {
         "Landi": 1,
@@ -605,8 +605,8 @@
       "handBonuses": { "RF": null, "SF": null, "PO": null }
     },
     {
-      "id": 37,
-      "dayId": 8,
+      "id": 33,
+      "dayId": 7,
       "playerCount": 7,
       "pointsByPlayer": {
         "Landi": 0,
@@ -623,8 +623,8 @@
       "handBonuses": { "RF": null, "SF": null, "PO": null }
     },
     {
-      "id": 38,
-      "dayId": 8,
+      "id": 34,
+      "dayId": 7,
       "playerCount": 7,
       "pointsByPlayer": {
         "Landi": 0,
@@ -677,7 +677,7 @@
       "handBonuses": { "RF": null, "SF": null, "PO": null }
     },
     {
-      "id": 32,
+      "id": 37,
       "dayId": 8,
       "playerCount": 7,
       "pointsByPlayer": {
@@ -695,7 +695,7 @@
       "handBonuses": { "RF": null, "SF": null, "PO": "Ardit" }
     },
     {
-      "id": 33,
+      "id": 38,
       "dayId": 8,
       "playerCount": 8,
       "pointsByPlayer": {
@@ -713,7 +713,7 @@
       "handBonuses": { "RF": null, "SF": null, "PO": null }
     },
     {
-      "id": 34,
+      "id": 39,
       "dayId": 8,
       "playerCount": 8,
       "pointsByPlayer": {
@@ -731,7 +731,7 @@
       "handBonuses": { "RF": null, "SF": null, "PO": null }
     },
     {
-      "id": 35,
+      "id": 40,
       "dayId": 8,
       "playerCount": 8,
       "pointsByPlayer": {
@@ -749,16 +749,16 @@
       "handBonuses": { "RF": null, "SF": null, "PO": null }
     },
     {
-      "id": 36,
+      "id": 41,
       "dayId": 9,
-      "playerCount": 7,
+      "playerCount": 6,
       "pointsByPlayer": {
         "Landi": "x",
         "Duli": 1,
         "Antonio": 0,
         "Ervir": "x",
         "Ardit": 0,
-        "Visi": 0,
+        "Visi": "x",
         "Arber": 0,
         "Klanti": 4,
         "Denis": "x",
@@ -767,9 +767,9 @@
       "handBonuses": { "RF": null, "SF": null, "PO": "Arber" }
     },
     {
-      "id": 37,
+      "id": 42,
       "dayId": 9,
-      "playerCount": 8,
+      "playerCount": 6,
       "pointsByPlayer": {
         "Landi": "x",
         "Duli": 1,
@@ -785,9 +785,9 @@
       "handBonuses": { "RF": null, "SF": null, "PO": null }
     },
     {
-      "id": 38,
+      "id": 43,
       "dayId": 9,
-      "playerCount": 8,
+      "playerCount": 6,
       "pointsByPlayer": {
         "Landi": "x",
         "Duli": 1,
@@ -803,9 +803,9 @@
       "handBonuses": { "RF": null, "SF": null, "PO": null }
     },
     {
-      "id": 39,
+      "id": 44,
       "dayId": 9,
-      "playerCount": 8,
+      "playerCount": 6,
       "pointsByPlayer": {
         "Landi": "x",
         "Duli": 0,
@@ -821,9 +821,9 @@
       "handBonuses": { "RF": null, "SF": null, "PO": null }
     },
     {
-      "id": 40,
+      "id": 45,
       "dayId": 9,
-      "playerCount": 8,
+      "playerCount": 6,
       "pointsByPlayer": {
         "Landi": "x",
         "Duli": 4,
@@ -835,6 +835,114 @@
         "Klanti": 0,
         "Denis": "x",
         "Gesti": 0
+      },
+      "handBonuses": { "RF": null, "SF": null, "PO": null }
+    },
+    {
+      "id": 46,
+      "dayId": 10,
+      "playerCount": 8,
+      "pointsByPlayer": {
+        "Landi": 0,
+        "Duli": 2,
+        "Antonio": 0,
+        "Ervir": 5,
+        "Ardit": "x",
+        "Visi": 1,
+        "Arber": 0,
+        "Klanti": 3,
+        "Denis": "x",
+        "Gesti": 0
+      },
+      "handBonuses": { "RF": null, "SF": null, "PO": "Ervir" }
+    },
+    {
+      "id": 47,
+      "dayId": 10,
+      "playerCount": 8,
+      "pointsByPlayer": {
+        "Landi": 1,
+        "Duli": 0,
+        "Antonio": 0,
+        "Ervir": 0,
+        "Ardit": "x",
+        "Visi": 2,
+        "Arber": 3,
+        "Klanti": 5,
+        "Denis": "x",
+        "Gesti": 0
+      },
+      "handBonuses": { "RF": null, "SF": null, "PO": null }
+    },
+    {
+      "id": 48,
+      "dayId": 10,
+      "playerCount": 8,
+      "pointsByPlayer": {
+        "Landi": 3,
+        "Duli": 1,
+        "Antonio": 0,
+        "Ervir": 0,
+        "Ardit": "x",
+        "Visi": 5,
+        "Arber": 0,
+        "Klanti": 0,
+        "Denis": "x",
+        "Gesti": 2
+      },
+      "handBonuses": { "RF": null, "SF": null, "PO": "Landi" }
+    },
+    {
+      "id": 49,
+      "dayId": 10,
+      "playerCount": 8,
+      "pointsByPlayer": {
+        "Landi": 3,
+        "Duli": 1,
+        "Antonio": 5,
+        "Ervir": 0,
+        "Ardit": "x",
+        "Visi": 2,
+        "Arber": 0,
+        "Klanti": 0,
+        "Denis": "x",
+        "Gesti": 0
+      },
+      "handBonuses": { "RF": null, "SF": null, "PO": "Visi" }
+    },
+    {
+      "id": 50,
+      "dayId": 10,
+      "playerCount": 8,
+      "pointsByPlayer": {
+        "Landi": 0,
+        "Duli": 0,
+        "Antonio": 3,
+        "Ervir": 5,
+        "Ardit": "x",
+        "Visi": 0,
+        "Arber": 2,
+        "Klanti": 1,
+        "Denis": "x",
+        "Gesti": 0
+      },
+      "handBonuses": { "RF": null, "SF": null, "PO": null }
+    },
+    {
+      "id": 51,
+      "dayId": 10,
+      "playerCount": 6,
+      "pointsByPlayer": {
+        "Landi": 0,
+        "Duli": 4,
+        "Antonio": 0,
+        "Ervir": "x",
+        "Ardit": "x",
+        "Visi": 0,
+        "Arber": 2,
+        "Klanti": 1,
+        "Denis": "x",
+        "Gesti": "x"
       },
       "handBonuses": { "RF": null, "SF": null, "PO": null }
     }
